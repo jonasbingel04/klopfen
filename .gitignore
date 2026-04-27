@@ -18,3 +18,4 @@ dist/
 # OS spezifisch
 .DS_Store
 Thumbs.db
+/.ai/mcp/mcp.json
